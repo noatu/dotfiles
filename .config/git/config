@@ -5,6 +5,7 @@
 [core]
     editor = hx
     pager = delta
+    quotePath = false
 [diff]
     tool = nvimdiff
     algorithm = histogram

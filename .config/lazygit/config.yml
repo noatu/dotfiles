@@ -2,7 +2,7 @@ promptToReturnFromSubprocess: false
 gui:
   # One of 'rounded' (default) | 'single' | 'double' | 'hidden' | 'bold'
   border: single
-  showFileTree: false
+  showFileTree: true
 git:
   autoFetch: false
   overrideGpg: true

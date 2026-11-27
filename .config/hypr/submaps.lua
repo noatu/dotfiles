@@ -53,7 +53,7 @@ end)
 
 hl.define_submap("wallpaper", "reset", function()
     for i = 0, 9 do
-        exec(tostring(i), "hyprctl hyprpaper wallpaper ,.walls/wall" .. i)
+        exec(tostring(i), "hyprctl hyprpaper wallpaper eDP-1,.walls/wall" .. i)
     end
 
     leave_keys(mod .. " + W")

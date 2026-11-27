@@ -82,7 +82,7 @@ auto-format = true
 [[language]]
 name = "typst"
 auto-format = true
-language-servers = ["tinymist"]
+language-servers = ["tinymist", "dsty"]
 
 [language-server.tinymist]
 command = "tinymist"
@@ -91,6 +91,11 @@ command = "tinymist"
 formatterPrintWidth = 100  # can't stand 120
 formatterMode = "typstyle" # or typstfmt
 exportPdf = "never"        # onSave, default: never
+
+[language-server.dsty]
+command = "dsty"
+args = ["lsp"]
+config = { full = true }
 
 
 [[language]]
